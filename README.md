@@ -82,5 +82,5 @@ Once the deployment completes successfully, Terraform will output the public and
 * Direct ID Referencing: Security groups must be attached to EC2 instances using the vpc_security_group_ids attribute and referenced via the resource ID rather than the resource name to prevent multi-region lookup errors.
 
 Diagram for the project
+<img width="1100" height="600" alt="photo_2026-05-30_23-18-56" src="https://github.com/user-attachments/assets/03af7869-eaae-4daa-87d7-ea9f24b0b3e1" />
 
-<img width="1004" height="555" alt="2026-05-30 (10)(1)" src="https://github.com/user-attachments/assets/2bb6e05c-1d17-42e7-89e3-bb57f7641307" />
